@@ -1,0 +1,13 @@
+{
+  "name": "omnicure-provider-hub-conference-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/model.test.js",
+    "check": "node --check dist/app.js && node --check dist/model.js"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}
